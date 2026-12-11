@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T12:01:13.951Z",
+  "timestamp": "2026-12-11T12:47:45.059Z",
   "providers": [
     {
       "name": "apis-guru",
@@ -25150,6 +25150,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Filestack MCP",
+      "description": "Upload, transform, OCR, convert and sign files for agents; 19 tools",
+      "link": "https://github.com/filestack/filestack-claude-plugin",
+      "auth": "apiKey",
+      "cors": "claude code / cursor",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "12happy",
       "description": "Create uptime monitors and read incidents, uptime and response times from an AI client",
       "link": "https://github.com/12happyhq/12happy-mcp",
@@ -25310,6 +25320,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "CrowdWisdom Trading",
+      "description": "Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX",
+      "link": "https://www.crowdwisdomtrading.com/x402",
+      "auth": "no",
+      "cors": "glama",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Data and APIs",
       "description": "Search, read and call 125+ data APIs: sanctions, barcodes, IP intelligence, companies, holidays",
       "link": "https://dataandapis.com/mcp/setup",
@@ -25365,6 +25385,16 @@
       "link": "https://github.com/itulo/eu-nordic-open-data-mcp",
       "auth": "no",
       "cors": "npm · mcp registry · glama",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "European Financial Data",
+      "description": "European listed-company financials from ESEF filings, short positions, insider trades and holdings",
+      "link": "https://eurofindata.com/docs/mcp",
+      "auth": "apiKey",
+      "cors": "–",
       "categories": ["Public"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -25510,6 +25540,26 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "ipvolt Proxy Toolkit",
+      "description": "Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed",
+      "link": "https://github.com/ipvolt/proxy-toolkit-mcp",
+      "auth": "no",
+      "cors": "glama · mcp registry",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "iQuota",
+      "description": "Live availability, rates and direct booking at independent hotels and holiday rentals",
+      "link": "https://iquota.io/developers",
+      "auth": "no",
+      "cors": "glama",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Ironflow",
       "description": "Hyperliquid trades, liquidations, funding and wallet data, SQL and liquidation alerts",
       "link": "https://github.com/ironflowsh/mcp",
@@ -25535,6 +25585,16 @@
       "link": "https://meetkuro.com/agents/",
       "auth": "OAuth",
       "cors": "–",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "KWeather",
+      "description": "Korean neighborhood weather, fine dust, warnings and world/model forecasts",
+      "link": "https://api.kweather.co.kr/guides/weather-mcp",
+      "auth": "apiKey",
+      "cors": "glama · mcp registry",
       "categories": ["Public"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -25750,6 +25810,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Scigantic",
+      "description": "Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry",
+      "link": "https://scigantic.com/blog/scigantic-mcp-server",
+      "auth": "no",
+      "cors": "glama · mcp registry",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Scrape.ly",
       "description": "Search 500+ ready-made web scrapers, run them in the cloud and read structured results from datasets",
       "link": "https://scrape.ly/docs/mcp",
@@ -25805,6 +25875,16 @@
       "link": "https://github.com/sky-access/skyaccess-mcp",
       "auth": "no",
       "cors": "cursor · glama",
+      "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "SLDX",
+      "description": "MCP server for Brazilian B3 market data: stock quotes, dividends, fundamentals and funds",
+      "link": "https://api.sldx.com.br/homepage/mcp",
+      "auth": "apiKey",
+      "cors": "glama · mcp registry",
       "categories": ["Public"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -25876,6 +25956,16 @@
       "auth": "OAuth",
       "cors": "glama · npm",
       "categories": ["Public"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "TRTcompare",
+      "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records, each dated",
+      "link": "https://trtcompare.co/data",
+      "auth": "no",
+      "cors": "glama · mcp registry",
+      "categories": ["Public", "Health"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
     },
@@ -26230,6 +26320,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "AniBG",
+      "description": "Anime background images without characters, searchable by place and time of day",
+      "link": "https://anibg.com/developers/",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Anime"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "AniDB",
       "description": "Anime Database",
       "link": "https://wiki.anidb.net/HTTP_API_Definition",
@@ -26373,6 +26473,16 @@
       "name": "NekosBest",
       "description": "Neko Images & Anime roleplaying GIFs",
       "link": "https://docs.nekos.best",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Anime"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "One Piece",
+      "description": "One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec",
+      "link": "https://www.onepieceapi.com/documentation",
       "auth": "no",
       "cors": "yes",
       "categories": ["Anime"],
@@ -26753,6 +26863,16 @@
       "name": "Favicondl",
       "description": "Get any website's favicon by URL (SVG/PNG/ICO), with JSON metadata and fallbacks",
       "link": "https://favicondl.com/documentation.html",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Art & Design"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "favicons",
+      "description": "Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs",
+      "link": "https://github.com/peleda-app/favicons/blob/main/docs/API.md",
       "auth": "no",
       "cors": "yes",
       "categories": ["Art & Design"],
@@ -27160,6 +27280,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "FreeRPC",
+      "description": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+      "link": "https://freerpc.com",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Blockchain"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Get Started with Web3",
       "description": "Bilingual Web3 lessons, glossary search and role-based learning paths",
       "link": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
@@ -27290,6 +27420,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Al Montaka",
+      "description": "Islamic research content, subject categories, metadata, and filters",
+      "link": "https://content.mofeed.org/Api/api-documentation",
+      "auth": "no",
+      "cors": "unknown",
+      "categories": ["Books"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Amanah Sunnah",
       "description": "Semantic search across Quran, Hadith, Tafsir & 18K+ Rijal narrators",
       "link": "https://sunnah.amanahagent.cloud/developers",
@@ -27305,6 +27445,16 @@
       "link": "https://bayan.alwa7i.com/api",
       "auth": "no",
       "cors": "yes",
+      "categories": ["Books"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Bayan Al-Islam",
+      "description": "Multilingual educational content and resources about Islam",
+      "link": "https://www.byenah.com/swagger/index.html",
+      "auth": "no",
+      "cors": "unknown",
       "categories": ["Books"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -27445,6 +27595,16 @@
       "link": "https://gutendex.com/",
       "auth": "no",
       "cors": "unknown",
+      "categories": ["Books"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "IslamHouse",
+      "description": "Multilingual Islamic books, articles, fatwas, audio, and video",
+      "link": "https://developers.islamhouse.com/",
+      "auth": "apiKey",
+      "cors": "yes",
       "categories": ["Books"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -27690,10 +27850,30 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Deedz",
+      "description": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+      "link": "https://www.deedz.fr/developpeurs",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Business"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Domainsdb.info",
       "description": "Registered Domain Names Search",
       "link": "https://domainsdb.info/",
       "auth": "no",
+      "cors": "no",
+      "categories": ["Business"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "EInvoice Engine",
+      "description": "Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox",
+      "link": "https://einvoiceengine.com/docs/quickstart",
+      "auth": "apiKey",
       "cors": "no",
       "categories": ["Business"],
       "openapiSpec": null,
@@ -27770,6 +27950,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Govseer",
+      "description": "EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages",
+      "link": "https://govseer.com/docs/api",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Business"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "gstinapi",
       "description": "Verify Indian GST numbers (GSTIN): legal name, status, address and return filing history; free tier",
       "link": "https://www.gstinapi.in/docs",
@@ -27825,6 +28015,16 @@
       "link": "https://meetkatalis.com/apis",
       "auth": "apiKey",
       "cors": "no",
+      "categories": ["Business"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Kontoros",
+      "description": "Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials",
+      "link": "https://www.kontoros.lt/api",
+      "auth": "no",
+      "cors": "yes",
       "categories": ["Business"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -28242,10 +28442,10 @@
     {
       "name": "Checkiday - National Holiday",
       "description": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
-      "link": "https://apilayer.com/marketplace/checkiday-api",
+      "link": "https://apilayer.com/developers/suite",
       "auth": "apiKey",
       "cors": "unknown",
-      "categories": ["Calendar"],
+      "categories": ["Calendar", "Documents & Productivity", "Finance", "Photography"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
     },
@@ -28375,6 +28575,16 @@
       "link": "http://www.lectserve.com",
       "auth": "no",
       "cors": "unknown",
+      "categories": ["Calendar"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Markets Open",
+      "description": "Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect",
+      "link": "https://marketsopen.today/datasets",
+      "auth": "no",
+      "cors": "yes",
       "categories": ["Calendar"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -29040,6 +29250,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "ChainK9",
+      "description": "Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key",
+      "link": "https://api.chaink9.com",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Cryptocurrency"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "CoinAPI",
       "description": "All Currency Exchanges integrate under a single api",
       "link": "https://docs.coinapi.io/",
@@ -29065,6 +29285,16 @@
       "link": "https://docs.pro.coinbase.com/#api",
       "auth": "apiKey",
       "cors": "unknown",
+      "categories": ["Cryptocurrency"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Coinbell",
+      "description": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+      "link": "https://coinbell.org/developers",
+      "auth": "apiKey",
+      "cors": "yes",
       "categories": ["Cryptocurrency"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -29255,6 +29485,16 @@
       "link": "https://www.cryptingup.com/apidoc/#introduction",
       "auth": "no",
       "cors": "unknown",
+      "categories": ["Cryptocurrency"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Crypto Cycle Index",
+      "description": "Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON",
+      "link": "https://cryptocycleindex.com/data/",
+      "auth": "no",
+      "cors": "yes",
       "categories": ["Cryptocurrency"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -30710,6 +30950,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "base64hub",
+      "description": "Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up",
+      "link": "https://base64hub.com/docs/api/",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Beeceptor",
       "description": "Build a mock Rest API endpoint in seconds",
       "link": "https://beeceptor.com/",
@@ -30875,6 +31125,16 @@
       "link": "https://claudecookie.com/api/",
       "auth": "no",
       "cors": "yes",
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Cloudbrowser",
+      "description": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+      "link": "https://cloudbrowser.tv/docs/api",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Development"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -32270,6 +32530,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "QRCode Alligator",
+      "description": "Create dynamic QR codes and short links, change destinations after printing, read scan statistics",
+      "link": "https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Qrcode Monkey",
       "description": "Integrate custom and unique looking QR codes into your system or workflow",
       "link": "https://www.qrcode-monkey.com/qr-code-api-with-logo/",
@@ -32343,6 +32613,16 @@
       "name": "Rejax",
       "description": "Reverse AJAX service to notify clients",
       "link": "https://rejax.io/",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "RemoteDraw",
+      "description": "Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier",
+      "link": "https://remotedraw.com/docs/api",
       "auth": "apiKey",
       "cors": "no",
       "categories": ["Development"],
@@ -33050,6 +33330,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "WhatsDownNow",
+      "description": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+      "link": "https://whatsdownnow.com/developers",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "XLSX Inspector",
       "description": "Inspect XLSX/XLSM structure: sheets, formulas, macros and external links",
       "link": "https://api.lifestep.io",
@@ -33425,6 +33715,16 @@
       "link": "https://doc.cheap/docs",
       "auth": "apiKey",
       "cors": "yes",
+      "categories": ["Documents & Productivity"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "DocMint",
+      "description": "Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier",
+      "link": "https://docmint.app.mintapis.com/docs",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Documents & Productivity"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -33880,16 +34180,6 @@
       "sources": ["github-public-apis"]
     },
     {
-      "name": "Smart Image Enhancement",
-      "description": "Performs image upscaling by adding detail to images through multiple super-resolution algorithms",
-      "link": "https://apilayer.com/marketplace/image_enhancement-api",
-      "auth": "apiKey",
-      "cors": "unknown",
-      "categories": ["Documents & Productivity"],
-      "openapiSpec": null,
-      "sources": ["github-public-apis"]
-    },
-    {
       "name": "staffSign",
       "description": "Digital employment contract API with QES/eIDAS support for HR and staffing",
       "link": "https://staffsign.de/docs",
@@ -33935,6 +34225,16 @@
       "link": "https://wakatime.com/developers",
       "auth": "no",
       "cors": "unknown",
+      "categories": ["Documents & Productivity"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Webcite",
+      "description": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+      "link": "https://webcite.co/api-docs",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Documents & Productivity"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -34430,6 +34730,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Transmitly",
+      "description": "Transactional email API and SMTP relay with inbound inboxes and delivery states",
+      "link": "https://transmitly.io/docs/api-reference",
+      "auth": "apiKey",
+      "cors": "unknown",
+      "categories": ["Email"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "TrustLookup",
       "description": "Verify email syntax, MX and live mailbox; detect disposable, role and catch-all addresses",
       "link": "https://trustlookup.io/docs",
@@ -34563,6 +34873,16 @@
       "name": "Fun Fact",
       "description": "A simple HTTPS api that can randomly select and return a fact from the FFA database",
       "link": "https://api.aakhilv.me",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Entertainment"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "GiggleTime",
+      "description": "Family-friendly joke of the day in 26 languages, with translated labels",
+      "link": "https://www.giggletime.app/en/widget",
       "auth": "no",
       "cors": "yes",
       "categories": ["Entertainment"],
@@ -35110,6 +35430,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Sabaki Dance",
+      "description": "Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide",
+      "link": "https://sabaki.dance/developers",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Events"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "SeatGeek",
       "description": "Search events, venues and performers",
       "link": "https://platform.seatgeek.com/",
@@ -35225,16 +35555,6 @@
       "link": "https://developers.bb.com.br/home",
       "auth": "OAuth",
       "cors": "yes",
-      "categories": ["Finance"],
-      "openapiSpec": null,
-      "sources": ["github-public-apis"]
-    },
-    {
-      "name": "Bank Data",
-      "description": "Instant IBAN and SWIFT number validation across the globe",
-      "link": "https://apilayer.com/marketplace/bank_data-api",
-      "auth": "apiKey",
-      "cors": "unknown",
       "categories": ["Finance"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -36100,6 +36420,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "SLDX",
+      "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+      "link": "https://api.sldx.com.br/docs/",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Finance"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "SmartAPI",
       "description": "Gain access to set of  and create end-to-end broking services",
       "link": "https://smartapi.angelbroking.com/",
@@ -36185,16 +36515,6 @@
       "link": "https://t21.one/en/developers/",
       "auth": "apiKey",
       "cors": "no",
-      "categories": ["Finance"],
-      "openapiSpec": null,
-      "sources": ["github-public-apis"]
-    },
-    {
-      "name": "Tax Data",
-      "description": "Instant VAT number and tax validation across the globe",
-      "link": "https://apilayer.com/marketplace/tax_data-api",
-      "auth": "apiKey",
-      "cors": "unknown",
       "categories": ["Finance"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -36455,6 +36775,16 @@
       "link": "https://chompthis.com/api/",
       "auth": "apiKey",
       "cors": "unknown",
+      "categories": ["Food & Drink"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "ClipParse",
+      "description": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+      "link": "https://docs.clipparse.com/",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Food & Drink"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -38330,6 +38660,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Geocoding Info",
+      "description": "Forward and reverse geocoding based on OpenStreetMap data",
+      "link": "https://geocoding.info/geocoding-api.aspx",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Geocoding"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Geodata.gov.gr",
       "description": "Open geospatial data and API service for Greece",
       "link": "https://geodata.gov.gr/en/",
@@ -38365,6 +38705,16 @@
       "link": "https://geographql.netlify.app",
       "auth": "no",
       "cors": "yes",
+      "categories": ["Geocoding"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "GeoIPHub",
+      "description": "IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score",
+      "link": "https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Geocoding"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -39250,6 +39600,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Which District India",
+      "description": "Indian PIN codes to post offices, district and state; towns and villages to districts",
+      "link": "https://which-district-india.at01.io/api/",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Geocoding"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Yandex.Maps Geocoder",
       "description": "Use geocoding to get an object's coordinates from its address",
       "link": "https://yandex.com/dev/maps/geocoder",
@@ -39794,6 +40154,16 @@
       "description": "Look up, search and validate US CBP FIRMS facility codes for ports, warehouses and FTZs",
       "link": "https://docs.firmsapi.com/",
       "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Government"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "FreeTender",
+      "description": "Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS",
+      "link": "https://freetender.net/developers",
+      "auth": "no",
       "cors": "yes",
       "categories": ["Government"],
       "openapiSpec": null,
@@ -41300,6 +41670,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "WIMSTA Formula Registry",
+      "description": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
+      "link": "https://wimsta.com/registry/",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Health"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "AI Dev Jobs",
       "description": "AI/ML engineering job aggregator with REST, RSS, and MCP endpoints",
       "link": "https://aidevboard.com/openapi.yaml",
@@ -41495,6 +41875,16 @@
       "link": "https://docs.talroo.com/api/search",
       "auth": "apiKey",
       "cors": "unknown",
+      "categories": ["Jobs"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "JobsGlitch",
+      "description": "Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority",
+      "link": "https://jobsglitch.com/developer",
+      "auth": "apiKey",
+      "cors": "yes",
       "categories": ["Jobs"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -41845,6 +42235,16 @@
       "link": "https://audexum.com/docs",
       "auth": "apiKey",
       "cors": "yes",
+      "categories": ["Machine Learning"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Autelica Capture QA",
+      "description": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+      "link": "https://app.autelica.com/check/docs/api",
+      "auth": "apiKey",
+      "cors": "no",
       "categories": ["Machine Learning"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -42383,6 +42783,16 @@
       "name": "Tanvo",
       "description": "Image, video and song generation on 30 AI models (Nano Banana, Kling, Veo, Suno), with a free tier",
       "link": "https://tanvo.ai/developers/api",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Machine Learning"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "TeamoRouter",
+      "description": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+      "link": "https://teamorouter.com/docs",
       "auth": "apiKey",
       "cors": "yes",
       "categories": ["Machine Learning"],
@@ -43790,6 +44200,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Palimpsest",
+      "description": "Revision-safe China economic observations and censorship measurement datasets with keyless MCP",
+      "link": "https://www.palimpsest.info",
+      "auth": "no",
+      "cors": "unknown",
+      "categories": ["Open Data"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Pan Africa Data",
       "description": "Macroeconomic and subnational income distribution data for all 54 African countries",
       "link": "https://panafricadata.com",
@@ -43823,6 +44243,16 @@
       "name": "PeakMetrics",
       "description": "News articles and public datasets",
       "link": "https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news",
+      "auth": "apiKey",
+      "cors": "unknown",
+      "categories": ["Open Data"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "PetrolCast",
+      "description": "Official fuel prices by country, with history, forecasts and their accuracy record",
+      "link": "https://petrolcast.com/developers",
       "auth": "apiKey",
       "cors": "unknown",
       "categories": ["Open Data"],
@@ -43955,6 +44385,16 @@
       "link": "https://statorigin.org/docs/api",
       "auth": "no",
       "cors": "yes",
+      "categories": ["Open Data"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "STK",
+      "description": "Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0",
+      "link": "https://stk-evidence.com/docs#rules",
+      "auth": "no",
+      "cors": "no",
       "categories": ["Open Data"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -44295,6 +44735,16 @@
       "link": "https://developers.epo.org/",
       "auth": "OAuth",
       "cors": "unknown",
+      "categories": ["Patent"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "NameCheck",
+      "description": "Free US trademark search and YouTube handle check, no key required",
+      "link": "https://getnamecheck.xyz/api/",
+      "auth": "no",
+      "cors": "no",
       "categories": ["Patent"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -44874,16 +45324,6 @@
       "description": "Integrate Google Photos with your apps or devices",
       "link": "https://developers.google.com/photos",
       "auth": "OAuth",
-      "cors": "unknown",
-      "categories": ["Photography"],
-      "openapiSpec": null,
-      "sources": ["github-public-apis"]
-    },
-    {
-      "name": "Image Upload",
-      "description": "Image Optimization",
-      "link": "https://apilayer.com/marketplace/image_upload-api",
-      "auth": "apiKey",
       "cors": "unknown",
       "categories": ["Photography"],
       "openapiSpec": null,
@@ -45940,6 +46380,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "CheckLeaked",
+      "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+      "link": "https://checkleaked.cc/developers",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Security"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "CISA Known Exploited Vulnerabilities",
       "description": "CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates",
       "link": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev",
@@ -46255,6 +46705,16 @@
       "link": "https://www.loginradius.com/docs/",
       "auth": "apiKey",
       "cors": "yes",
+      "categories": ["Security"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "MandateGuard",
+      "description": "Spending-policy layer for AI agents with signed mandate receipts",
+      "link": "https://mandateguard.getingeniousai.com/openapi.json",
+      "auth": "apiKey",
+      "cors": "unknown",
       "categories": ["Security"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -47190,6 +47650,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Groundsocial",
+      "description": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+      "link": "https://groundsocial.dev/docs",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Social"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "HackerNews",
       "description": "Social news for CS and entrepreneurship",
       "link": "https://github.com/HackerNews/API",
@@ -47198,6 +47668,16 @@
       "categories": ["Social", "Content"],
       "openapiSpec": null,
       "sources": ["github-public-apis", "mixedanalytics"]
+    },
+    {
+      "name": "Handles",
+      "description": "Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn",
+      "link": "https://handlesapi.com/docs",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Social"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
     },
     {
       "name": "Hashnode",
@@ -48000,6 +48480,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Korean League Standings",
+      "description": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+      "link": "https://thesportswave.net/developers",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Sports & Fitness"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "LiftRadar",
       "description": "Ski resorts across Europe: open lifts and slopes, snow depth and avalanche level",
       "link": "https://liftradar.eu/api",
@@ -48580,6 +49070,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Hello World",
+      "description": "Multi-language \"Hello World\" greetings in JSON with typographic variants",
+      "link": "https://vorodev.com/api/helloworld",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Test Data"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "ItsThisForThat",
       "description": "Generate Random startup ideas",
       "link": "https://itsthisforthat.com/api.php",
@@ -49020,6 +49520,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "SlopCheck",
+      "description": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+      "link": "https://slopcheck.io/developers",
+      "auth": "no",
+      "cors": "yes",
+      "categories": ["Text Analysis"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Tisane",
       "description": "Text Analytics with focus on detection of abusive content and law enforcement applications",
       "link": "https://tisane.ai/",
@@ -49125,6 +49635,16 @@
       "link": "https://developer.postnord.com/api",
       "auth": "apiKey",
       "cors": "unknown",
+      "categories": ["Tracking"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "ShipmentTracking",
+      "description": "Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses",
+      "link": "https://shipmenttrackingapi.com/docs",
+      "auth": "apiKey",
+      "cors": "yes",
       "categories": ["Tracking"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -50150,6 +50670,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Transportli",
+      "description": "Car shipping price ranges and carrier bids (price ranges need no key)",
+      "link": "https://transportli.com/auto-transport/car-shipping-api/",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Transportation"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Travel Risk Aviation",
       "description": "Flight status, airports, airlines, airline safety and in-flight Wi-Fi data",
       "link": "https://api.travelriskapi.com/ext/reference/",
@@ -50525,6 +51055,16 @@
       "link": "https://www.fueleconomy.gov/feg/ws/index.shtml",
       "auth": "no",
       "cors": "unknown",
+      "categories": ["Vehicle"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "GetFreeCarCheck",
+      "description": "UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests",
+      "link": "https://getfreecarcheck.co.uk/developers/docs",
+      "auth": "no",
+      "cors": "yes",
       "categories": ["Vehicle"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -51250,6 +51790,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "Vertov",
+      "description": "List and upload workspace videos, get share links, and subscribe to video events",
+      "link": "https://vertov.app/docs/api",
+      "auth": "apiKey",
+      "cors": "yes",
+      "categories": ["Video"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Video to Markdown",
       "description": "Turn a YouTube URL into a markdown thumbnail image link",
       "link": "https://video-to-markdown.com/api",
@@ -51490,6 +52040,16 @@
       "sources": ["github-public-apis"]
     },
     {
+      "name": "KWeather",
+      "description": "Korean neighborhood-level weather, forecasts, fine dust and warnings",
+      "link": "https://api.kweather.co.kr/docs/kw-current",
+      "auth": "apiKey",
+      "cors": "no",
+      "categories": ["Weather"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
       "name": "Meltema",
       "description": "Multi-model weather: GFS, ECMWF AIFS/IFS and a 31-member GEFS ensemble, keyless point forecasts",
       "link": "https://meltema.com/docs",
@@ -51525,6 +52085,16 @@
       "link": "https://api.met.no/weatherapi/documentation",
       "auth": "user-agent",
       "cors": "unknown",
+      "categories": ["Weather"],
+      "openapiSpec": null,
+      "sources": ["github-public-apis"]
+    },
+    {
+      "name": "Meteosource",
+      "description": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+      "link": "https://www.meteosource.com",
+      "auth": "apiKey",
+      "cors": "yes",
       "categories": ["Weather"],
       "openapiSpec": null,
       "sources": ["github-public-apis"]
@@ -52590,6 +53160,16 @@
       "sources": ["mixedanalytics"]
     },
     {
+      "name": "Recherche d’entreprises",
+      "description": "French company register (SIREN/SIRET search)",
+      "link": "https://recherche-entreprises.api.gouv.fr/docs/",
+      "auth": "no",
+      "cors": null,
+      "categories": ["Government"],
+      "openapiSpec": null,
+      "sources": ["mixedanalytics"]
+    },
+    {
       "name": "NYC Open Data",
       "description": "New York City open data",
       "link": "https://opendata.cityofnewyork.us/how-to/#apidocumentation",
@@ -53610,16 +54190,6 @@
       "sources": ["publicapis-dev"]
     },
     {
-      "name": "PokéAPI",
-      "description": "Pokémon data, including imagery.",
-      "link": "https://publicapis.dev/resource/pokeapi/jgfk6dlr",
-      "auth": null,
-      "cors": null,
-      "categories": ["Anime"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
       "name": "Shikimori",
       "description": "Anime discovery, tracking, forum, rates.",
       "link": "https://publicapis.dev/resource/shikimori/59jmnbg0",
@@ -53656,6 +54226,16 @@
       "auth": null,
       "cors": null,
       "categories": ["Anime"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
+      "name": "54ch10",
+      "description": "Pre-interact JSON risk briefs for address, token and URL.",
+      "link": "https://publicapis.dev/resource/54ch10/uwdzbqh1",
+      "auth": null,
+      "cors": null,
+      "categories": ["Anti Malware"],
       "openapiSpec": null,
       "sources": ["publicapis-dev"]
     },
@@ -54941,8 +55521,8 @@
     },
     {
       "name": "Non-Working Days",
-      "description": "Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other.",
-      "link": "https://publicapis.dev/resource/non-working-days/fv96mj09",
+      "description": "Database of ICS files for non working days.",
+      "link": "https://publicapis.dev/resource/non-working-days/vkeq9dvc",
       "auth": null,
       "cors": null,
       "categories": ["Calendar"],
@@ -54951,8 +55531,8 @@
     },
     {
       "name": "Non-Working Days",
-      "description": "Database of ICS files for non working days.",
-      "link": "https://publicapis.dev/resource/non-working-days/vkeq9dvc",
+      "description": "Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other.",
+      "link": "https://publicapis.dev/resource/non-working-days/fv96mj09",
       "auth": null,
       "cors": null,
       "categories": ["Calendar"],
@@ -55270,6 +55850,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "AI DECISIONS",
+      "description": "Crypto address risk screening: sanctions hits, mixer exposure, AI-agent detection and a calibrated risk tier across six chains.",
+      "link": "https://publicapis.dev/resource/ai-decisions/24x3xtyi",
+      "auth": null,
+      "cors": null,
+      "categories": ["Cryptocurrency"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Alchemy Ethereum",
       "description": "Ethereum Node-as-a-Service Provider.",
       "link": "https://publicapis.dev/resource/alchemy-ethereum/8ga6qgdj",
@@ -55381,7 +55971,7 @@
     },
     {
       "name": "CabalSpy",
-      "description": "Real-time KOL, smart money and whale wallet tracking across Solana, Ethereum, BNB Chain, Base and Robinhood Chain. 2,000+ labeled wallets, REST and WebSocket.",
+      "description": "Real-time trades, holdings and PnL of 6,000+ labeled KOL, Smart Money and whale wallets on Solana, BNB, Base, Ethereum, Robinhood Chain and Elysium.",
       "link": "https://publicapis.dev/resource/cabalspy/wg9vnpqa",
       "auth": null,
       "cors": null,
@@ -55513,16 +56103,6 @@
       "name": "Coinpaprika",
       "description": "Cryptocurrencies prices, volume and more.",
       "link": "https://publicapis.dev/resource/coinpaprika/4l2p45r5",
-      "auth": null,
-      "cors": null,
-      "categories": ["Cryptocurrency"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
-      "name": "CoinRanking",
-      "description": "Live Cryptocurrency data.",
-      "link": "https://publicapis.dev/resource/coinranking/llcqk2li",
       "auth": null,
       "cors": null,
       "categories": ["Cryptocurrency"],
@@ -55820,6 +56400,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "EuroValidate",
+      "description": "EU VAT (VIES), IBAN and EORI validation with company name & address lookup.",
+      "link": "https://publicapis.dev/resource/eurovalidate/346nbwmv",
+      "auth": null,
+      "cors": null,
+      "categories": ["Data Validation"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Lob.com",
       "description": "US Address Verification.",
       "link": "https://publicapis.dev/resource/lob-com/aczngsas",
@@ -56030,6 +56620,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "AI for Database",
+      "description": "Ask databases in plain English, build dashboards, and run scheduled database workflows. Scoped REST API with OpenAPI docs.",
+      "link": "https://publicapis.dev/resource/ai-for-database/fk8j13y9",
+      "auth": null,
+      "cors": null,
+      "categories": ["Development"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Amazonscraperapi",
       "description": "Amazon product, search & batch scraping API with residential proxies (1000 free).",
       "link": "https://publicapis.dev/resource/amazonscraperapi/rdesirz9",
@@ -56190,16 +56790,6 @@
       "sources": ["publicapis-dev"]
     },
     {
-      "name": "Blynk-Cloud",
-      "description": "Control IoT Devices from Blynk IoT Cloud.",
-      "link": "https://publicapis.dev/resource/blynk-cloud/6cwdtks5",
-      "auth": null,
-      "cors": null,
-      "categories": ["Development"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
       "name": "Chinese Text Project",
       "description": "Online open-access digital library for pre-modern Chinese texts.",
       "link": "https://publicapis.dev/resource/chinese-text-project/9w207gz2",
@@ -56280,9 +56870,9 @@
       "sources": ["publicapis-dev"]
     },
     {
-      "name": "WordsAPI",
-      "description": "An API for the English Language. Find definitions, related words, and more.",
-      "link": "https://publicapis.dev/resource/wordsapi/zswv3x4p",
+      "name": "Words",
+      "description": "Definitions and synonyms for more than 150,000 words.",
+      "link": "https://publicapis.dev/resource/words/zswv3x4p",
       "auth": null,
       "cors": null,
       "categories": ["Dictionaries"],
@@ -56761,7 +57351,7 @@
     },
     {
       "name": "Mailtrap",
-      "description": "A service for the safe testing of emails sent from the development and staging environments.",
+      "description": "Email API and SMTP for transactional and bulk email, with webhooks, email logs and inbound email.",
       "link": "https://publicapis.dev/resource/mailtrap/375a7zg6",
       "auth": null,
       "cors": null,
@@ -59530,6 +60120,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "GridNews",
+      "description": "Market news, press releases, and sentiment analysis tagged by ticker symbol.",
+      "link": "https://publicapis.dev/resource/gridnews/lvqoj6kb",
+      "auth": null,
+      "cors": null,
+      "categories": ["News"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "HackerNews Node",
       "description": "Api to get related articles about Node.js in Hacker News.",
       "link": "https://publicapis.dev/resource/hackernews-node/97izdee0",
@@ -59713,16 +60313,6 @@
       "name": "Trove",
       "description": "Search through the National Library of Australia collection of 1000s of digitised newspapers.",
       "link": "https://publicapis.dev/resource/trove/bz523ycw",
-      "auth": null,
-      "cors": null,
-      "categories": ["News"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
-      "name": "Webz.io News API",
-      "description": "Webz.io News APIs provide global news data for search, monitoring, analytics, and AI applications, with powerful filters and natural-language search.",
-      "link": "https://publicapis.dev/resource/webz-io-news-api/gy4xslmf",
       "auth": null,
       "cors": null,
       "categories": ["News"],
@@ -61630,6 +62220,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "SI5 Global",
+      "description": "Product lookup by GTIN/EAN or name for ERP, POS and e-commerce, with brands, images and NCM/CEST when available.",
+      "link": "https://publicapis.dev/resource/si5-global/gblas4lb",
+      "auth": null,
+      "cors": null,
+      "categories": ["Shopping"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Tokopedia",
       "description": "Tokopedia's Official API for integration of various services from Tokopedia.",
       "link": "https://publicapis.dev/resource/tokopedia/g2vcjf9p",
@@ -61850,6 +62450,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "LurkAPI",
+      "description": "LurkAPI turns public pages on 16 social platforms into clean JSON. One GET request, about a second on average, most calls 1 credit. 100 free credits, no card.",
+      "link": "https://publicapis.dev/resource/lurkapi/c7pb03aq",
+      "auth": null,
+      "cors": null,
+      "categories": ["Social"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Meetup",
       "description": "Data about Meetups from Meetup.com.",
       "link": "https://publicapis.dev/resource/meetup/pocmpq1g",
@@ -61920,18 +62530,8 @@
       "sources": ["publicapis-dev"]
     },
     {
-      "name": "Reddit",
-      "description": "Homepage of the internet.",
-      "link": "https://publicapis.dev/resource/reddit/nw0pv1mj",
-      "auth": null,
-      "cors": null,
-      "categories": ["Social"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
       "name": "Odds-API.io",
-      "description": "Pre-match and live betting odds from 450+ bookmakers across 34 sports over REST and WebSocket.",
+      "description": "Pre-match and live betting odds from 500+ bookmakers across 37 sports over REST and WebSocket.",
       "link": "https://publicapis.dev/resource/odds-api-io/tttmza7d",
       "auth": null,
       "cors": null,
@@ -62100,6 +62700,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "Football Charts",
+      "description": "Results, standings, fixtures, goal timing and model probabilities for 93 football leagues.",
+      "link": "https://publicapis.dev/resource/football-charts/mss5pqd4",
+      "auth": null,
+      "cors": null,
+      "categories": ["Sports & Fitness"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "Football Highlights",
       "description": "Real time football (soccer) highlights from over +950 leagues.",
       "link": "https://publicapis.dev/resource/football-highlights/isalhbcq",
@@ -62193,16 +62803,6 @@
       "name": "NBA Data",
       "description": "All NBA Stats DATA, Games, Livescore, Standings, Statistics.",
       "link": "https://publicapis.dev/resource/nba-data/j4lvxj63",
-      "auth": null,
-      "cors": null,
-      "categories": ["Sports & Fitness"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
-      "name": "NBA Stats",
-      "description": "Postman docs for comprehensive NBA player statistics, advanced metrics, and detailed shot chart data.",
-      "link": "https://publicapis.dev/resource/nba-stats/dw8mflj6",
       "auth": null,
       "cors": null,
       "categories": ["Sports & Fitness"],
@@ -62730,6 +63330,16 @@
       "sources": ["publicapis-dev"]
     },
     {
+      "name": "Aviation Safety Data",
+      "description": "164,068 aircraft accident narratives from 128 official investigation authorities, plus FAA data.",
+      "link": "https://publicapis.dev/resource/aviation-safety-data/g39f578v",
+      "auth": null,
+      "cors": null,
+      "categories": ["Transportation"],
+      "openapiSpec": null,
+      "sources": ["publicapis-dev"]
+    },
+    {
       "name": "AviationAPI",
       "description": "FAA Aeronautical Charts and Publications, Airport Information, and Airport Weather.",
       "link": "https://publicapis.dev/resource/aviationapi/z75nai6q",
@@ -62943,16 +63553,6 @@
       "name": "REFUGE Restrooms",
       "description": "Provides safe restroom access for transgender, intersex and gender nonconforming individuals.",
       "link": "https://publicapis.dev/resource/refuge-restrooms/7yiuck9x",
-      "auth": null,
-      "cors": null,
-      "categories": ["Transportation"],
-      "openapiSpec": null,
-      "sources": ["publicapis-dev"]
-    },
-    {
-      "name": "Road511",
-      "description": "Unified traffic data from 65 US/CA jurisdictions: events, cameras, signs, bridges, truck routes.",
-      "link": "https://publicapis.dev/resource/road511/gvaa83xo",
       "auth": null,
       "cors": null,
       "categories": ["Transportation"],
