@@ -8,255 +8,197 @@ vi.mock('axios', () => ({
   },
 }));
 
-const tableHtml = `
-<html>
-<body>
-<figure class="wp-block-table">
-<table id="myTable">
-<thead>
-<tr><th>#</th><th>CATEGORY</th><th>API NAME</th><th>DESCRIPTION</th><th>SAMPLE URL</th></tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>Art &amp; Images</td>
-  <td><a href="https://api.artic.edu/docs/" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.artic.edu/docs/" rel="noreferrer noopener">Art Institute of Chicago</a></td>
-  <td>Artwork from the museum</td>
-  <td><a href="https://api.artic.edu/api/v1/artworks" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.artic.edu/api/v1/artworks" rel="noreferrer noopener">https://api.artic.edu/api/v1/artworks</a></td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>Content</td>
-  <td><a href="https://github.com/HackerNews/API" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://github.com/HackerNews/API" rel="noreferrer noopener">HackerNews</a></td>
-  <td>Hacker News API</td>
-  <td><a href="https://hacker-news.firebaseio.com/v0/item/8863.json" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://hacker-news.firebaseio.com/v0/item/8863.json" rel="noreferrer noopener">https://hacker-news.firebaseio.com/v0/item/8863.json</a></td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>Crypto &amp; Finance</td>
-  <td><a href="https://www.coingecko.com/en/api/documentation" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://www.coingecko.com/en/api/documentation" rel="noreferrer noopener">CoinGecko</a></td>
-  <td>Cryptocurrency market data</td>
-  <td><a href="https://api.coingecko.com/api/v3/coins/markets" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.coingecko.com/api/v3/coins/markets" rel="noreferrer noopener">https://api.coingecko.com/api/v3/coins/markets</a></td>
-</tr>
-<tr>
-  <td>4</td>
-  <td>Developer Tools</td>
-  <td><a href="https://www.ipify.org/" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://www.ipify.org/" rel="noreferrer noopener">IPify</a></td>
-  <td>Get public IP address</td>
-  <td><a href="https://api.ipify.org?format=json" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.ipify.org?format=json" rel="noreferrer noopener">https://api.ipify.org?format=json</a></td>
-</tr>
-<tr>
-  <td>5</td>
-  <td>Fun &amp; Games</td>
-  <td><a href="https://api.chucknorris.io/" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.chucknorris.io/" rel="noreferrer noopener">Chuck Norris Jokes</a></td>
-  <td>Chuck Norris facts</td>
-  <td><a href="https://api.chucknorris.io/jokes/random" target="_blank" rel="noreferrer noopener"></a><a target="_blank" href="https://api.chucknorris.io/jokes/random" rel="noreferrer noopener">https://api.chucknorris.io/jokes/random</a></td>
-</tr>
-</tbody>
-</table>
-</figure>
-</body>
-</html>
-`;
+const artCard = `
+<li class="flex flex-col gap-3">
+  <div>
+    <a href="https://api.artic.edu/docs/#quick-start" target="_blank">Art Institute of Chicago</a>
+    <span data-slot="badge">Art &amp; Images</span>
+  </div>
+  <p>Artwork from the museum</p>
+  <div><code>https://api.artic.edu/api/v1/artworks/search?q=cats</code><button>Copy curl</button></div>
+</li>`;
 
-const tableHtmlSingleLink = `
-<html>
-<body>
-<figure class="wp-block-table">
-<table id="myTable">
-<thead>
-<tr><th>#</th><th>CATEGORY</th><th>API NAME</th><th>DESCRIPTION</th><th>SAMPLE URL</th></tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>Crypto &amp; Finance</td>
-  <td><a href="https://developers.coinbase.com/api/v2" target="_blank" rel="noreferrer noopener">CoinBase</a></td>
-  <td>Currency codes and names</td>
-  <td><a href="https://api.coinbase.com/v2/currencies" target="_blank" rel="noreferrer noopener">https://api.coinbase.com/v2/currencies</a></td>
-</tr>
-</tbody>
-</table>
-</figure>
-</body>
-</html>
-`;
+const hackerNewsCard = `
+<li>
+  <div>
+    <a href="https://github.com/HackerNews/API">HackerNews</a>
+    <span data-slot="badge">  content  </span>
+  </div>
+  <p>Hacker News &amp; &lt;stories&gt; &#169;</p>
+  <div><code>https://hacker-news.firebaseio.com/v0/item/8863.json</code></div>
+</li>`;
+
+const unrelatedCard = `
+<li>
+  <a href="https://mixedanalytics.com/blog">Read our blog</a>
+  <p>Unrelated content</p>
+</li>`;
+
+function page(cards: string, listAttributes = ''): string {
+  return `<html><body>
+    <nav><a href="https://mixedanalytics.com/">Home</a></nav>
+    <ul><li><a href="https://mixedanalytics.com/about">About</a></li></ul>
+    <div>
+      <div><input type="search" placeholder="Search 199 APIs..."><button>All</button></div>
+      <ul ${listAttributes}>${cards}</ul>
+    </div>
+  </body></html>`;
+}
+
+function mockPage(html: string): void {
+  vi.mocked(axios.get).mockResolvedValue({ data: html });
+}
 
 describe('sources/mixedanalytics', () => {
   describe('fetchApis', () => {
-    it('should fetch and parse APIs from the table', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
+    it('parses multiple API cards, ignoring unrelated links and list items', async () => {
+      mockPage(page(`${unrelatedCard}${artCard}${hackerNewsCard}`));
 
       const entries = await fetcher.fetchApis();
 
-      expect(entries).toHaveLength(5);
+      expect(entries).toEqual([
+        {
+          name: 'Art Institute of Chicago',
+          description: 'Artwork from the museum',
+          link: 'https://api.artic.edu/docs/#quick-start',
+          auth: 'no',
+          cors: null,
+          categories: ['Art & Images'],
+          openapiSpec: null,
+          sources: ['mixedanalytics'],
+        },
+        {
+          name: 'HackerNews',
+          description: 'Hacker News & <stories> ©',
+          link: 'https://github.com/HackerNews/API',
+          auth: 'no',
+          cors: null,
+          categories: ['Content'],
+          openapiSpec: null,
+          sources: ['mixedanalytics'],
+        },
+      ]);
+      expect(axios.get).toHaveBeenCalledWith(fetcher.sourceUrl, { timeout: 15000 });
     });
 
-    it('should extract name and link correctly', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
+    it('decodes title and documentation link entities and normalizes categories', async () => {
+      mockPage(
+        page(`<li><div>
+          <a href="http://example.com/docs?x=1&amp;y=2#start">Crypto &amp; Finance &#169;</a>
+          <span data-slot="badge">crypto-and_finance</span>
+        </div><p>Market &amp; data</p><code>https://example.com/sample</code></li>`)
+      );
 
-      const entries = await fetcher.fetchApis();
+      const [entry] = await fetcher.fetchApis();
 
-      expect(entries[0].name).toBe('Art Institute of Chicago');
-      expect(entries[0].link).toBe('https://api.artic.edu/docs/');
-      expect(entries[1].name).toBe('HackerNews');
-      expect(entries[1].link).toBe('https://github.com/HackerNews/API');
-    });
-
-    it('should handle single-link rows (no empty first link)', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtmlSingleLink });
-
-      const entries = await fetcher.fetchApis();
-
-      expect(entries).toHaveLength(1);
-      expect(entries[0].name).toBe('CoinBase');
-      expect(entries[0].link).toBe('https://developers.coinbase.com/api/v2');
-    });
-
-    it('should set auth to "no" for all entries', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
-
-      const entries = await fetcher.fetchApis();
-
-      entries.forEach((entry) => {
-        expect(entry.auth).toBe('no');
+      expect(entry).toMatchObject({
+        name: 'Crypto & Finance ©',
+        link: 'http://example.com/docs?x=1&y=2#start',
+        categories: ['Crypto & Finance'],
+        description: 'Market & data',
       });
     });
 
-    it('should extract category from the CATEGORY column', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
+    it('ignores cards with missing names or missing, relative, malformed and non-HTTP links', async () => {
+      const invalidLinks = [
+        '',
+        ' /relative',
+        'ftp://invalid.com',
+        'javascript:void(0)',
+        'https://',
+        'https:example.com',
+      ];
+      const invalidCards = invalidLinks.map(
+        (href) => `<li><div>
+          <a ${href ? `href="${href}"` : ''}>Invalid API</a><span data-slot="badge">Test</span>
+        </div><p>Invalid entry</p><code>https://example.com/sample</code></li>`
+      );
+      mockPage(
+        page(`${invalidCards.join('')}
+          <li><div><a href="https://example.com/docs"> </a><span data-slot="badge">Test</span></div>
+            <p>Empty title</p><code>https://example.com/sample</code></li>
+          <li><div><span data-slot="badge">Test</span></div>
+            <p>No title anchor</p><code>https://example.com/sample</code></li>
+          <li><div><a>Missing href</a><span data-slot="badge">Test</span></div>
+            <p>Missing href</p><code>https://example.com/sample</code></li>
+          ${artCard}`)
+      );
 
       const entries = await fetcher.fetchApis();
 
-      expect(entries[0].categories).toEqual(['Art & Images']);
-      expect(entries[1].categories).toEqual(['Content']);
-      expect(entries[2].categories).toEqual(['Crypto & Finance']);
-      expect(entries[3].categories).toEqual(['Developer Tools']);
-      expect(entries[4].categories).toEqual(['Fun & Games']);
+      expect(entries.map((entry) => entry.name)).toEqual(['Art Institute of Chicago']);
     });
 
-    it('should extract description from the DESCRIPTION column', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
+    it('returns no entries when cards are recognized but none have a valid title link', async () => {
+      mockPage(
+        page(`<li><div><span data-slot="badge">Test</span></div>
+          <p>No title</p><div><a href="https://example.com/sample">Unrelated link</a>
+          <code>https://example.com/sample</code></div></li>`)
+      );
+
+      await expect(fetcher.fetchApis()).resolves.toEqual([]);
+    });
+
+    it('prefers the title anchor beside the badge over other links in a card', async () => {
+      mockPage(
+        page(`<li><a href="https://example.com/unrelated">Unrelated link</a>
+          <div><a href="https://example.com/docs">API</a><span data-slot="badge">Test</span></div>
+          <p>Description</p><code>https://example.com/sample</code></li>`)
+      );
+
+      const [entry] = await fetcher.fetchApis();
+
+      expect(entry).toMatchObject({ name: 'API', link: 'https://example.com/docs' });
+    });
+
+    it('returns null for missing descriptions and falls back to Uncategorized', async () => {
+      mockPage(
+        page(`<li><div><a href="https://example.com/docs">API</a>
+          <span data-slot="badge"> </span></div><p> </p><code>https://example.com/sample</code></li>
+          <li><div><a href="https://example.org/docs">Other API</a></div>
+          <code>https://example.org/sample</code></li>`)
+      );
 
       const entries = await fetcher.fetchApis();
 
-      expect(entries[0].description).toBe('Artwork from the museum');
-      expect(entries[1].description).toBe('Hacker News API');
+      expect(entries.map(({ categories, description }) => ({ categories, description }))).toEqual([
+        { categories: ['Uncategorized'], description: null },
+        { categories: ['Uncategorized'], description: null },
+      ]);
     });
 
-    it('should set cors and openapiSpec to null', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
+    it('returns an empty array for a recognized empty list', async () => {
+      mockPage(page(''));
+      await expect(fetcher.fetchApis()).resolves.toEqual([]);
 
-      const entries = await fetcher.fetchApis();
+      mockPage('<html><body><ul id="api-list"></ul></body></html>');
+      await expect(fetcher.fetchApis()).resolves.toEqual([]);
 
-      entries.forEach((entry) => {
-        expect(entry.cors).toBeNull();
-        expect(entry.openapiSpec).toBeNull();
-      });
+      mockPage('<html><body><ul aria-label="APIs"></ul></body></html>');
+      await expect(fetcher.fetchApis()).resolves.toEqual([]);
     });
 
-    it('should set sources to fetcher name', async () => {
-      vi.mocked(axios.get).mockResolvedValue({ data: tableHtml });
-
-      const entries = await fetcher.fetchApis();
-
-      entries.forEach((entry) => {
-        expect(entry.sources).toEqual(['mixedanalytics']);
-      });
+    it('throws when the API list is absent or its populated structure is unexpected', async () => {
+      const error = 'Could not find the expected Mixed Analytics API card list';
+      for (const html of [
+        '<html><body><p>No API list</p></body></html>',
+        '<html><body><ul><li><a href="https://example.com">Unrelated</a></li></ul></body></html>',
+        page(unrelatedCard),
+        '<html><body><table id="myTable"><tbody><tr><td>Old layout</td></tr></tbody></table></body></html>',
+      ]) {
+        mockPage(html);
+        await expect(fetcher.fetchApis()).rejects.toThrow(error);
+      }
     });
 
-    it('should skip rows with no valid link', async () => {
-      const html = `
-<html>
-<body>
-<figure class="wp-block-table">
-<table id="myTable">
-<thead>
-<tr><th>#</th><th>CATEGORY</th><th>API NAME</th><th>DESCRIPTION</th><th>SAMPLE URL</th></tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>Test</td>
-  <td><a></a><a>No Link API</a></td>
-  <td>Has no href</td>
-  <td><a href="https://example.com">https://example.com</a></td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>Test</td>
-  <td><a href="https://valid.com/api" target="_blank"></a><a target="_blank" href="https://valid.com/api">Valid API</a></td>
-  <td>Valid entry</td>
-  <td><a href="https://valid.com/sample">https://valid.com/sample</a></td>
-</tr>
-</tbody>
-</table>
-</figure>
-</body>
-</html>
-`;
-      vi.mocked(axios.get).mockResolvedValue({ data: html });
+    it('propagates request failures', async () => {
+      const error = new Error('Request timed out');
+      vi.mocked(axios.get).mockRejectedValue(error);
 
-      const entries = await fetcher.fetchApis();
-
-      expect(entries).toHaveLength(1);
-      expect(entries[0].name).toBe('Valid API');
+      await expect(fetcher.fetchApis()).rejects.toBe(error);
     });
 
-    it('should skip rows with non-http links', async () => {
-      const html = `
-<html>
-<body>
-<figure class="wp-block-table">
-<table id="myTable">
-<thead>
-<tr><th>#</th><th>CATEGORY</th><th>API NAME</th><th>DESCRIPTION</th><th>SAMPLE URL</th></tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>Test</td>
-  <td><a href="ftp://invalid.com" target="_blank"></a><a target="_blank" href="ftp://invalid.com">FTP API</a></td>
-  <td>Uses ftp</td>
-  <td><a href="https://example.com">https://example.com</a></td>
-</tr>
-</tbody>
-</table>
-</figure>
-</body>
-</html>
-`;
-      vi.mocked(axios.get).mockResolvedValue({ data: html });
-
-      const entries = await fetcher.fetchApis();
-
-      expect(entries).toHaveLength(0);
-    });
-
-    it('should return empty array for empty table', async () => {
-      const html = `
-<html>
-<body>
-<figure class="wp-block-table">
-<table id="myTable">
-<thead>
-<tr><th>#</th><th>CATEGORY</th><th>API NAME</th><th>DESCRIPTION</th><th>SAMPLE URL</th></tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-</figure>
-</body>
-</html>
-`;
-      vi.mocked(axios.get).mockResolvedValue({ data: html });
-
-      const entries = await fetcher.fetchApis();
-
-      expect(entries).toHaveLength(0);
-    });
-
-    it('should have correct fetcher metadata', () => {
+    it('has the expected fetcher metadata', () => {
       expect(fetcher.name).toBe('mixedanalytics');
       expect(fetcher.sourceUrl).toBe(
         'https://mixedanalytics.com/blog/list-actually-free-open-no-auth-needed-apis/'
