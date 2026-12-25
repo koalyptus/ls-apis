@@ -106,6 +106,7 @@ npm run format:fix
 npm run ls-apis -- -q <query>
 npm run ls-apis -- -c <category>
 npm run ls-apis -- -a <auth>
+npm run ls-apis -- categories --sort count
 
 # Build all packages (shared → CLI)
 npm run build
@@ -128,6 +129,7 @@ ls-apis -q <query>
 
 - `@ls-apis/cli` publishes `dist/index.js`, bundled with esbuild; `chalk` and `yargs` stay external.
 - CLI build compiles shared types, typechecks with `tsc --noEmit`, and bundles the CLI and shared runtime.
+- The CLI build runs `npm --prefix ../shared run build` before typechecking; `prepack` runs the build before packaging.
 - `@ls-apis/shared` stays private and is a CLI development dependency only. `npm run check:package` verifies an isolated install (use `-- --published` to test the registry package).
 
 ## Shared Package Notes
