@@ -252,6 +252,17 @@ After configuring, the client should discover the tools and resources listed abo
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | npm run mcp
 ```
 
+## CLI Build and Publish Notes
+
+- The published CLI entrypoint is `packages/cli/dist/index.js`, a single esbuild bundle that includes the private `@ls-apis/shared` runtime.
+- `packages/cli/src/` contains TypeScript sources.
+- `packages/cli` build script runs:
+  - `npm --prefix ../shared run build` to compile shared types
+  - `tsc --noEmit` to typecheck the CLI
+  - `esbuild` to bundle the CLI and shared runtime, leaving `chalk` and `yargs` as external dependencies
+- `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
+- Run `npm run check:package` to test an isolated install and `npx` from the packed CLI; after publishing, use `npm run check:package -- --published` to verify the registry package.
+
 ## Project Structure
 
 See [`AGENTS.md`](./AGENTS.md#project-structure) for the full project layout. The repo is a monorepo with four packages under `packages/`:
@@ -301,15 +312,6 @@ npm run build
 # Build MCP server separately (not part of the root build)
 npm run build:mcp
 ```
-
-## CLI Build and Publish Notes
-
-- The published CLI entrypoint is `packages/cli/dist/index.js`.
-- `packages/cli/src/` contains TypeScript sources.
-- `packages/cli` build script runs:
-  - `tsc` to compile TS into `dist/`
-  - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
-- `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
 
 ## Data Schema
 
