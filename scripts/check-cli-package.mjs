@@ -82,7 +82,7 @@ async function waitForRegistry(name, version) {
   }
 }
 
-const temp = await mkdtemp(join(tmpdir(), 'ls-apis-package-'));
+const temp = await realpath(await mkdtemp(join(tmpdir(), 'ls-apis-package-')));
 try {
   const cli = JSON.parse(await readFile(join(root, 'packages', 'cli', 'package.json'), 'utf8'));
   const shared = JSON.parse(
