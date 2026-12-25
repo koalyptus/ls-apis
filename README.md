@@ -45,34 +45,34 @@ ls-apis -q weather
 
 ```bash
 # Search by keyword
-npm run ls-apis -- -q weather
+npx @ls-apis/cli -q weather
 
 # Filter by category
-npm run ls-apis -- -c weather
+npx @ls-apis/cli -c weather
 
 # Filter by authentication type
-npm run ls-apis -- -a apiKey
+npx @ls-apis/cli -a apiKey
 
 # Combine filters
-npm run ls-apis -- -q weather -c data -a oauth
+npx @ls-apis/cli -q weather -c data -a oauth
 
 # Limit results
-npm run ls-apis -- -q weather -l 10
+npx @ls-apis/cli -q weather -l 10
 
 # Output as JSON
-npm run ls-apis -- -q weather -o json
+npx @ls-apis/cli -q weather -o json
 
 # Sort by name
-npm run ls-apis -- -q weather -s name
+npx @ls-apis/cli -q weather -s name
 
 # List all categories
-npm run ls-apis -- categories
+npx @ls-apis/cli categories
 
 # List categories sorted by count
-npm run ls-apis -- categories --sort count
+npx @ls-apis/cli categories --sort count
 
 # List categories as JSON
-npm run ls-apis -- categories --output json
+npx @ls-apis/cli categories --output json
 ```
 
 ### Commands
