@@ -370,6 +370,14 @@ interface ApiEntry {
 
 Fetchers are auto-loaded via `loadAllFetchers()` in `sources/index.ts`.
 
+The Mixed Analytics fetcher parses API cards from its source page and throws if the expected list
+structure is missing or unrecognizable. A recognized empty list returns no entries. To test the
+parser without network access, run:
+
+```bash
+npm run test --workspace=@ls-apis/aggregator -- src/sources/tests/mixedanalytics.test.ts
+```
+
 ## Testing
 
 Tests use Vitest with v8 coverage:
