@@ -127,7 +127,7 @@ ls-apis -q <query>
 
 ## CLI Build Notes
 
-- `@ls-apis/cli` publishes `dist/index.js`, bundled with esbuild; `chalk` and `yargs` stay external.
+- `@ls-apis/cli` publishes `dist/index.js`, bundled with esbuild; all package dependencies stay external except the private shared workspace, which is aliased to its source and bundled.
 - CLI build compiles shared types, typechecks with `tsc --noEmit`, and bundles the CLI and shared runtime.
 - The CLI build runs `npm --prefix ../shared run build` before typechecking; `prepack` runs the build before packaging.
 - `@ls-apis/shared` stays private and is a CLI development dependency only. `npm run check:package` verifies an isolated install (use `-- --published` to test the registry package).

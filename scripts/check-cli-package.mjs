@@ -130,6 +130,9 @@ try {
   assert.equal(installedManifest.version, cli.version);
   assertRuntimeDependencies(installedManifest);
   const bundle = await readFile(join(installedCli, 'dist', 'index.js'), 'utf8');
+  assert.match(bundle, /\bfrom ["']chalk["']/, 'chalk must stay external');
+  assert.match(bundle, /\bfrom ["']yargs["']/, 'yargs must stay external');
+  assert.match(bundle, /\bfrom ["']yargs\/helpers["']/, 'yargs subpaths must stay external');
   assert.doesNotMatch(
     bundle,
     /(?:\bfrom\s*|\bimport\s*(?:\(\s*)?|\brequire\s*\(\s*)["']@ls-apis\/shared(?:\/[^"']*)?["']/,
