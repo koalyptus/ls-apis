@@ -33,11 +33,12 @@
   "scripts": {
     "test": "vitest run --coverage",
     "test:aggregator": "npm run test --workspace=@ls-apis/aggregator",
-    "test:cli": "npm run test --workspace=@ls-apis/cli",
+    "test:cli": "npm run test --workspace=packages/cli",
     "test:shared": "npm run test --workspace=@ls-apis/shared",
     "test:mcp": "npm run test --workspace=@ls-apis/mcp-server",
     "typecheck": "npm run build --workspace=@ls-apis/shared && npm run typecheck --workspaces --if-present",
     "check:package": "node scripts/check-cli-package.mjs",
+    "publish:scoped": "node scripts/publish-cli-scoped.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --check .",
@@ -46,7 +47,7 @@
     "qa": "cd packages/aggregator && npx tsx src/qa/index.ts",
     "ls-apis": "cd packages/cli && npx tsx src/index.ts",
     "mcp": "cd packages/mcp-server && npx tsx src/index.ts",
-    "build": "npm run build --workspace=@ls-apis/shared && npm run build --workspace=@ls-apis/cli",
+    "build": "npm run build --workspace=@ls-apis/shared && npm run build --workspace=packages/cli",
     "build:mcp": "npm run build --workspace=@ls-apis/mcp-server"
   },
   "devDependencies": {

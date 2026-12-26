@@ -1,10 +1,10 @@
 {
-  "name": "@ls-apis/cli",
+  "name": "ls-apis",
   "version": "0.0.39",
   "description": "Public APIs Discovery for Humans & Agents",
   "type": "module",
   "bin": {
-    "ls-apis": "./dist/index.js"
+    "ls-apis": "dist/index.js"
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
@@ -43,7 +43,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/koalyptus/ls-apis"
+    "url": "git+https://github.com/koalyptus/ls-apis.git"
   },
   "publishConfig": {
     "access": "public"

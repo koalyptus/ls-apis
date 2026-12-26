@@ -26,8 +26,13 @@ npm build
 ### Quick Start
 
 ```bash
-npm install -g @ls-apis/cli
-npm build
+npx ls-apis -q weather
+```
+
+To install the command globally:
+
+```bash
+npm install -g ls-apis
 ls-apis -q weather
 ```
 
@@ -35,7 +40,7 @@ ls-apis -q weather
 
 ```bash
 npm run build
-npm link --workspace=@ls-apis/cli
+npm link --workspace=packages/cli
 ls-apis -q weather
 ```
 
@@ -45,34 +50,34 @@ ls-apis -q weather
 
 ```bash
 # Search by keyword
-npm run ls-apis -- -q weather
+npx ls-apis -q weather
 
 # Filter by category
-npm run ls-apis -- -c weather
+npx ls-apis -c weather
 
 # Filter by authentication type
-npm run ls-apis -- -a apiKey
+npx ls-apis -a apiKey
 
 # Combine filters
-npm run ls-apis -- -q weather -c data -a oauth
+npx ls-apis -q weather -c data -a oauth
 
 # Limit results
-npm run ls-apis -- -q weather -l 10
+npx ls-apis -q weather -l 10
 
 # Output as JSON
-npm run ls-apis -- -q weather -o json
+npx ls-apis -q weather -o json
 
 # Sort by name
-npm run ls-apis -- -q weather -s name
+npx ls-apis -q weather -s name
 
 # List all categories
-npm run ls-apis -- categories
+npx ls-apis categories
 
 # List categories sorted by count
-npm run ls-apis -- categories --sort count
+npx ls-apis categories --sort count
 
 # List categories as JSON
-npm run ls-apis -- categories --output json
+npx ls-apis categories --output json
 ```
 
 ### Commands
@@ -86,10 +91,10 @@ npm run ls-apis -- categories --output json
 
 ```bash
 # Run QA via CLI
-npm run ls-apis -- qa
+npx ls-apis qa
 
 # Save QA report to custom path
-npm run ls-apis -- qa -f ./my-report.json
+npx ls-apis qa -f ./my-report.json
 ```
 
 ### QA Options
@@ -310,6 +315,7 @@ npm run build:mcp
   - `tsc` to compile TS into `dist/`
   - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
 - `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
+- The CLI is published as `ls-apis` and continues to be published as `@ls-apis/cli` for existing users.
 
 ## Data Schema
 

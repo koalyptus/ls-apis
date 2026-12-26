@@ -39,7 +39,7 @@ jobs:
           echo "QA clean — 0 issues"
 
       - name: Bump version
-        run: npm version patch --no-git-tag-version --workspace=@ls-apis/cli
+        run: npm version patch --no-git-tag-version --workspace=packages/cli
 
       - name: Check CLI package and runtime dependencies
         run: npm run check:package
@@ -65,7 +65,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to npm
-        run: npm publish --workspace=@ls-apis/cli
+        run: npm publish --workspace=packages/cli
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Publish scoped npm name
+        run: node scripts/publish-cli-scoped.mjs --publish
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 

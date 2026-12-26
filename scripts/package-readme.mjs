@@ -8,7 +8,7 @@ const ROOT_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const ROOT_README = resolve(ROOT_DIR, 'README.md');
 const CLI_README = resolve(ROOT_DIR, 'packages/cli/README.md');
 
-function buildCliReadme(rootReadme) {
+export function buildCliReadme(rootReadme) {
   return rootReadme
     .replace(/### Via npm link \(local development\)[\s\S]*?(?=## Usage)/, '')
     .replace(/npm run ls-apis --\s+/g, 'npx ls-apis ')
@@ -32,13 +32,14 @@ async function cleanCliReadme() {
   }
 }
 
-const action = process.argv[2];
-
-if (action === 'write') {
-  await writeCliReadme();
-} else if (action === 'clean') {
-  await cleanCliReadme();
-} else {
-  console.error('Usage: node scripts/package-readme.mjs <write|clean>');
-  process.exit(1);
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const action = process.argv[2];
+  if (action === 'write') {
+    await writeCliReadme();
+  } else if (action === 'clean') {
+    await cleanCliReadme();
+  } else {
+    console.error('Usage: node scripts/package-readme.mjs <write|clean>');
+    process.exit(1);
+  }
 }
