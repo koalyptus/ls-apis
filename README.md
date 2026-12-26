@@ -68,6 +68,9 @@ npm run ls-apis -- -q weather -s name
 # List all categories
 npm run ls-apis -- categories
 
+# List categories sorted by count
+npm run ls-apis -- categories --sort count
+
 # List categories as JSON
 npm run ls-apis -- categories --output json
 ```
@@ -260,8 +263,6 @@ See [`AGENTS.md`](./AGENTS.md#project-structure) for the full project layout. Th
 
 ## Scripts
 
-See [CLI build and publish notes](./AGENTS.md#cli-build-notes) for packaging details.
-
 ```bash
 # Install dependencies
 npm install
@@ -300,6 +301,15 @@ npm run build
 # Build MCP server separately (not part of the root build)
 npm run build:mcp
 ```
+
+## CLI Build and Publish Notes
+
+- The published CLI entrypoint is `packages/cli/dist/index.js`.
+- `packages/cli/src/` contains TypeScript sources.
+- `packages/cli` build script runs:
+  - `tsc` to compile TS into `dist/`
+  - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
+- `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
 
 ## Data Schema
 
