@@ -8,7 +8,7 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "build": "tsc && tsc-esm-fix --target dist",
+    "build": "npm --prefix ../shared run build && tsc --noEmit && esbuild src/index.ts --bundle --platform=node --format=esm --packages=external --alias:@ls-apis/shared=../shared/src --outfile=dist/index.js",
     "start": "node dist/index.js",
     "ls-apis": "node dist/index.js",
     "prepack": "npm run build && node ../../scripts/package-readme.mjs write",
@@ -17,7 +17,7 @@
     "test:watch": "vitest"
   },
   "files": [
-    "dist",
+    "dist/index.js",
     "data"
   ],
   "keywords": [
@@ -49,14 +49,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@ls-apis/shared": "*",
     "chalk": "^5.6.2",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
+    "@ls-apis/shared": "*",
     "@types/node": "^20.0.0",
     "@types/yargs": "^17.0.0",
-    "tsc-esm-fix": "^3.1.2",
+    "esbuild": "^0.28.1",
     "tsx": "^4.23.9",
     "typescript": "^5.0.0",
     "vitest": "^4.1.11"

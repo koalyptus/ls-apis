@@ -41,3 +41,6 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Check CLI package and runtime dependencies
+        run: npm run check:package

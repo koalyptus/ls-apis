@@ -41,6 +41,9 @@ jobs:
       - name: Bump version
         run: npm version patch --no-git-tag-version --workspace=@ls-apis/cli
 
+      - name: Check CLI package and runtime dependencies
+        run: npm run check:package
+
       - name: Create release branch and PR
         run: |
           VERSION=$(node -p "require('./packages/cli/package.json').version")
@@ -65,6 +68,9 @@ jobs:
         run: npm publish --workspace=@ls-apis/cli
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Smoke test published CLI
+        run: npm run check:package -- --published
 
       - name: Create GitHub release
         run: |

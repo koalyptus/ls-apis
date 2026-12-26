@@ -106,6 +106,7 @@ npm run format:fix
 npm run ls-apis -- -q <query>
 npm run ls-apis -- -c <category>
 npm run ls-apis -- -a <auth>
+npm run ls-apis -- categories --sort count
 
 # Build all packages (shared → CLI)
 npm run build
@@ -113,7 +114,7 @@ npm run build
 # Build MCP server separately (not part of the root build above)
 npm run build:mcp
 
-# Build CLI only (requires shared to be built first)
+# Build CLI only (also builds shared)
 npm run build --workspace=@ls-apis/cli
 
 # CLI search (from compiled output, workspace root)
@@ -126,10 +127,10 @@ ls-apis -q <query>
 
 ## CLI Build Notes
 
-- `@ls-apis/cli` publishes `dist/`.
-- CLI package build uses `tsc` then `tsc-esm-fix --target dist`.
-- `tsc-esm-fix` is required because Node ESM runtime requires explicit `.js` extensions in relative imports.
-- CLI depends on `@ls-apis/shared` — shared must be built first (`npm run build` at root handles this).
+- `@ls-apis/cli` publishes `dist/index.js`, bundled with esbuild; all package dependencies stay external except the private shared workspace, which is aliased to its source and bundled.
+- CLI build compiles shared types, typechecks with `tsc --noEmit`, and bundles the CLI and shared runtime.
+- The CLI build runs `npm --prefix ../shared run build` before typechecking; `prepack` runs the build before packaging.
+- `@ls-apis/shared` stays private and is a CLI development dependency only. `npm run check:package` verifies an isolated install (use `-- --published` to test the registry package).
 
 ## Shared Package Notes
 

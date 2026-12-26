@@ -1,6 +1,6 @@
 {
   "name": "ls-apis",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "private": true,
   "type": "module",
   "workspaces": [
@@ -37,6 +37,7 @@
     "test:shared": "npm run test --workspace=@ls-apis/shared",
     "test:mcp": "npm run test --workspace=@ls-apis/mcp-server",
     "typecheck": "npm run build --workspace=@ls-apis/shared && npm run typecheck --workspaces --if-present",
+    "check:package": "node scripts/check-cli-package.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --check .",
