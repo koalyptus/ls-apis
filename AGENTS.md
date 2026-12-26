@@ -131,6 +131,7 @@ ls-apis -q <query>
 - CLI build compiles shared types, typechecks with `tsc --noEmit`, and bundles the CLI and shared runtime.
 - The CLI build runs `npm --prefix ../shared run build` before typechecking; `prepack` runs the build before packaging.
 - `@ls-apis/shared` stays private and is a CLI development dependency only. `npm run check:package` verifies an isolated install (use `-- --published` to test the registry package).
+- The weekly release publishes the same CLI under both `ls-apis` and `@ls-apis/cli`. `npm run publish:scoped -- --dry-run` checks the scoped package without publishing.
 
 ## Shared Package Notes
 

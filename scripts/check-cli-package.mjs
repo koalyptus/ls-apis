@@ -148,6 +148,30 @@ try {
     ? ['exec', '--yes', '--', 'ls-apis']
     : ['exec', '--yes', `--package=${installTarget}`, '--', 'ls-apis'];
   smoke((args, cwd) => npm([...npxArgs, ...args], cwd, true), npxDir);
+  if (published) {
+    const scopedName = '@ls-apis/cli';
+    await waitForRegistry(scopedName, cli.version);
+    const scopedConsumer = join(temp, 'scoped');
+    await mkdir(scopedConsumer);
+    npm(
+      [
+        'install',
+        '--ignore-scripts',
+        '--no-audit',
+        '--no-fund',
+        '--package-lock=false',
+        `${scopedName}@${cli.version}`,
+      ],
+      scopedConsumer
+    );
+    const scopedCli = join(scopedConsumer, 'node_modules', '@ls-apis', 'cli');
+    const scopedManifest = JSON.parse(await readFile(join(scopedCli, 'package.json'), 'utf8'));
+    assert.equal(scopedManifest.name, scopedName);
+    assert.equal(scopedManifest.version, cli.version);
+    assertRuntimeDependencies(scopedManifest);
+    smoke((args, cwd) => node([join(scopedCli, 'dist', 'index.js'), ...args], cwd), scopedConsumer);
+    console.log(`Verified ${scopedName}@${cli.version} from npm.`);
+  }
   console.log(
     `Verified ${cli.name}@${cli.version}${published ? ' from npm' : ' from its tarball'}.`
   );

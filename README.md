@@ -315,7 +315,7 @@ npm run build:mcp
   - `tsc` to compile TS into `dist/`
   - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
 - `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
-- The CLI is published as `ls-apis` (formerly `@ls-apis/cli`).
+- The CLI is published as `ls-apis` and continues to be published as `@ls-apis/cli` for existing users.
 
 ## Data Schema
 
