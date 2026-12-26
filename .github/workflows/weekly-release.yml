@@ -39,10 +39,17 @@ jobs:
           echo "QA clean — 0 issues"
 
       - name: Bump version
-        run: npm version patch --no-git-tag-version --workspace=@ls-apis/cli
+        run: |
+          npm version patch --no-git-tag-version --workspace=@ls-apis/cli
+          npm version patch --no-git-tag-version --prefix packages/cli-alias
+          VERSION=$(node -p "require('./packages/cli/package.json').version")
+          npm pkg set "dependencies.@ls-apis/cli=$VERSION" --prefix packages/cli-alias
 
       - name: Check CLI package and runtime dependencies
         run: npm run check:package
+
+      - name: Check npm alias package
+        run: npm run check:alias
 
       - name: Create release branch and PR
         run: |
@@ -71,6 +78,14 @@ jobs:
 
       - name: Smoke test published CLI
         run: npm run check:package -- --published
+
+      - name: Publish npm alias
+        run: npm publish ./packages/cli-alias
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Smoke test published npm alias
+        run: npm run check:alias -- --published
 
       - name: Create GitHub release
         run: |

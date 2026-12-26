@@ -26,8 +26,13 @@ npm build
 ### Quick Start
 
 ```bash
-npm install -g @ls-apis/cli
-npm build
+npx ls-apis -q weather
+```
+
+To install the command globally:
+
+```bash
+npm install -g ls-apis
 ls-apis -q weather
 ```
 
@@ -45,34 +50,34 @@ ls-apis -q weather
 
 ```bash
 # Search by keyword
-npx @ls-apis/cli -q weather
+npx ls-apis -q weather
 
 # Filter by category
-npx @ls-apis/cli -c weather
+npx ls-apis -c weather
 
 # Filter by authentication type
-npx @ls-apis/cli -a apiKey
+npx ls-apis -a apiKey
 
 # Combine filters
-npx @ls-apis/cli -q weather -c data -a oauth
+npx ls-apis -q weather -c data -a oauth
 
 # Limit results
-npx @ls-apis/cli -q weather -l 10
+npx ls-apis -q weather -l 10
 
 # Output as JSON
-npx @ls-apis/cli -q weather -o json
+npx ls-apis -q weather -o json
 
 # Sort by name
-npx @ls-apis/cli -q weather -s name
+npx ls-apis -q weather -s name
 
 # List all categories
-npx @ls-apis/cli categories
+npx ls-apis categories
 
 # List categories sorted by count
-npx @ls-apis/cli categories --sort count
+npx ls-apis categories --sort count
 
 # List categories as JSON
-npx @ls-apis/cli categories --output json
+npx ls-apis categories --output json
 ```
 
 ### Commands
@@ -86,10 +91,10 @@ npx @ls-apis/cli categories --output json
 
 ```bash
 # Run QA via CLI
-npm run ls-apis -- qa
+npx ls-apis qa
 
 # Save QA report to custom path
-npm run ls-apis -- qa -f ./my-report.json
+npx ls-apis qa -f ./my-report.json
 ```
 
 ### QA Options
@@ -310,6 +315,7 @@ npm run build:mcp
   - `tsc` to compile TS into `dist/`
   - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
 - `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
+- `ls-apis` is the short npm alias for `@ls-apis/cli`. It delegates to the scoped package and is versioned and published alongside the weekly CLI release.
 
 ## Data Schema
 

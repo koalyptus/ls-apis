@@ -1,0 +1,23 @@
+{
+  "name": "ls-apis",
+  "version": "1.0.0",
+  "description": "Short npm alias for the ls-apis public API search CLI",
+  "type": "module",
+  "bin": {
+    "ls-apis": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koalyptus/ls-apis.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@ls-apis/cli": "0.0.40"
+  }
+}

@@ -38,6 +38,7 @@
     "test:mcp": "npm run test --workspace=@ls-apis/mcp-server",
     "typecheck": "npm run build --workspace=@ls-apis/shared && npm run typecheck --workspaces --if-present",
     "check:package": "node scripts/check-cli-package.mjs",
+    "check:alias": "node scripts/check-cli-alias.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --check .",
