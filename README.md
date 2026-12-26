@@ -260,6 +260,8 @@ See [`AGENTS.md`](./AGENTS.md#project-structure) for the full project layout. Th
 
 ## Scripts
 
+See [CLI build and publish notes](./AGENTS.md#cli-build-notes) for packaging details.
+
 ```bash
 # Install dependencies
 npm install
