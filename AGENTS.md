@@ -115,23 +115,22 @@ npm run build
 npm run build:mcp
 
 # Build CLI only (also builds shared)
-npm run build --workspace=@ls-apis/cli
+npm run build --workspace=packages/cli
 
 # CLI search (from compiled output, workspace root)
 node packages/cli/dist/index.js -q <query>
 
 # CLI search (globally, after npm link)
-npm link --workspace=@ls-apis/cli
+npm link --workspace=packages/cli
 ls-apis -q <query>
 ```
 
 ## CLI Build Notes
 
-- `@ls-apis/cli` publishes `dist/index.js`, bundled with esbuild; all package dependencies stay external except the private shared workspace, which is aliased to its source and bundled.
+- `ls-apis` publishes `dist/index.js`, bundled with esbuild; all package dependencies stay external except the private shared workspace, which is aliased to its source and bundled.
 - CLI build compiles shared types, typechecks with `tsc --noEmit`, and bundles the CLI and shared runtime.
 - The CLI build runs `npm --prefix ../shared run build` before typechecking; `prepack` runs the build before packaging.
 - `@ls-apis/shared` stays private and is a CLI development dependency only. `npm run check:package` verifies an isolated install (use `-- --published` to test the registry package).
-- `packages/cli-alias/` is a standalone `ls-apis` npm alias, not a workspace: the root package already uses that name. It delegates to `@ls-apis/cli` and is checked with `npm run check:alias` (use `-- --published` for the registry).
 
 ## Shared Package Notes
 

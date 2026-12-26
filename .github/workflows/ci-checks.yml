@@ -44,6 +44,3 @@ jobs:
 
       - name: Check CLI package and runtime dependencies
         run: npm run check:package
-
-      - name: Check npm alias package
-        run: npm run check:alias

@@ -40,7 +40,7 @@ ls-apis -q weather
 
 ```bash
 npm run build
-npm link --workspace=@ls-apis/cli
+npm link --workspace=packages/cli
 ls-apis -q weather
 ```
 
@@ -315,7 +315,7 @@ npm run build:mcp
   - `tsc` to compile TS into `dist/`
   - `tsc-esm-fix --target dist` to add `.js` extensions required by Node ESM runtime
 - `prepack` in the CLI package runs the build before packaging, so npm publish includes ready-to-run JavaScript.
-- `ls-apis` is the short npm alias for `@ls-apis/cli`. It delegates to the scoped package and is versioned and published alongside the weekly CLI release.
+- The CLI is published as `ls-apis` (formerly `@ls-apis/cli`).
 
 ## Data Schema
 
