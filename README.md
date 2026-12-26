@@ -36,6 +36,8 @@ npm install -g ls-apis
 ls-apis -q weather
 ```
 
+Already using `@ls-apis/cli`? It remains published and supported.
+
 ### Via npm link (local development)
 
 ```bash
