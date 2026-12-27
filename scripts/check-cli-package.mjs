@@ -88,6 +88,8 @@ try {
   const shared = JSON.parse(
     await readFile(join(root, 'packages', 'shared', 'package.json'), 'utf8')
   );
+  assert.equal(cli.name, 'ls-apis', 'CLI must publish under the short npm name');
+  assert.equal(cli.bin['ls-apis'], 'dist/index.js');
   assert.equal(shared.private, true, '@ls-apis/shared must remain private');
   assertRuntimeDependencies(cli);
 
@@ -99,7 +101,7 @@ try {
     installTarget = `${cli.name}@${cli.version}`;
   } else {
     const output = JSON.parse(
-      npm(['pack', '--workspace=@ls-apis/cli', '--pack-destination', temp, '--json'], root, true)
+      npm(['pack', '--workspace=packages/cli', '--pack-destination', temp, '--json'], root, true)
     );
     const pack = Array.isArray(output) ? output[0] : (output[cli.name] ?? output);
     const paths = new Set(pack.files.map((file) => file.path));
@@ -119,7 +121,7 @@ try {
     ],
     consumer
   );
-  const installedCli = join(consumer, 'node_modules', '@ls-apis', 'cli');
+  const installedCli = join(consumer, 'node_modules', cli.name);
   assert.equal(
     (await lstat(installedCli)).isSymbolicLink(),
     false,
@@ -142,12 +144,34 @@ try {
 
   const npxDir = join(temp, 'npx');
   await mkdir(npxDir);
-  const npxTarget = published ? `${cli.name}@${cli.version}` : installTarget;
-  smoke(
-    (args, cwd) =>
-      npm(['exec', '--yes', `--package=${npxTarget}`, '--', 'ls-apis', ...args], cwd, true),
-    npxDir
-  );
+  const npxArgs = published
+    ? ['exec', '--yes', '--', 'ls-apis']
+    : ['exec', '--yes', `--package=${installTarget}`, '--', 'ls-apis'];
+  smoke((args, cwd) => npm([...npxArgs, ...args], cwd, true), npxDir);
+  if (published) {
+    const scopedName = '@ls-apis/cli';
+    await waitForRegistry(scopedName, cli.version);
+    const scopedConsumer = join(temp, 'scoped');
+    await mkdir(scopedConsumer);
+    npm(
+      [
+        'install',
+        '--ignore-scripts',
+        '--no-audit',
+        '--no-fund',
+        '--package-lock=false',
+        `${scopedName}@${cli.version}`,
+      ],
+      scopedConsumer
+    );
+    const scopedCli = join(scopedConsumer, 'node_modules', '@ls-apis', 'cli');
+    const scopedManifest = JSON.parse(await readFile(join(scopedCli, 'package.json'), 'utf8'));
+    assert.equal(scopedManifest.name, scopedName);
+    assert.equal(scopedManifest.version, cli.version);
+    assertRuntimeDependencies(scopedManifest);
+    smoke((args, cwd) => node([join(scopedCli, 'dist', 'index.js'), ...args], cwd), scopedConsumer);
+    console.log(`Verified ${scopedName}@${cli.version} from npm.`);
+  }
   console.log(
     `Verified ${cli.name}@${cli.version}${published ? ' from npm' : ' from its tarball'}.`
   );

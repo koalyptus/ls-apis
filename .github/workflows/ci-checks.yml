@@ -44,3 +44,6 @@ jobs:
 
       - name: Check CLI package and runtime dependencies
         run: npm run check:package
+
+      - name: Check scoped npm package
+        run: npm run publish:scoped -- --dry-run
