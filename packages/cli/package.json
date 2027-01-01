@@ -1,6 +1,6 @@
 {
   "name": "ls-apis",
-  "version": "0.0.39",
+  "version": "0.0.40",
   "description": "Public APIs Discovery for Humans & Agents",
   "type": "module",
   "bin": {
