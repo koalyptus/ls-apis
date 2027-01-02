@@ -67,19 +67,36 @@ function smoke(command, cwd) {
   assert.ok(results[0].name && results[0].link && Array.isArray(results[0].categories));
 }
 
+// npm publish can take a few minutes to replicate the new version to the
+// registry endpoint clients read. Poll well past that instead of giving up
+// after a few seconds, which is what made the published smoke test fail on
+// the weekly release even though the package was live.
+const REGISTRY_POLL_ATTEMPTS = 20;
+const REGISTRY_POLL_INTERVAL_MS = 15_000;
+
 async function waitForRegistry(name, version) {
-  for (let attempt = 1; attempt <= 10; attempt++) {
+  const started = Date.now();
+  let lastError;
+  for (let attempt = 1; attempt <= REGISTRY_POLL_ATTEMPTS; attempt++) {
     try {
       const result = npm(['view', `${name}@${version}`, 'version', '--prefer-online'], root, true);
       assert.equal(result.trim(), version);
+      if (attempt > 1) {
+        console.log(
+          `Registry exposed ${name}@${version} on attempt ${attempt} after ${Date.now() - started}ms.`
+        );
+      }
       return;
     } catch (error) {
-      if (attempt === 10) {
-        throw error;
-      }
-      await setTimeout(5000);
+      lastError = error;
+      if (attempt === REGISTRY_POLL_ATTEMPTS) break;
+      await setTimeout(REGISTRY_POLL_INTERVAL_MS);
     }
   }
+  throw new Error(
+    `Registry did not expose ${name}@${version} after ${REGISTRY_POLL_ATTEMPTS} attempts ` +
+      `(${((Date.now() - started) / 1000).toFixed(0)}s): ${lastError?.message ?? lastError}`
+  );
 }
 
 const temp = await realpath(await mkdtemp(join(tmpdir(), 'ls-apis-package-')));
